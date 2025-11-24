@@ -21,3 +21,5 @@ Neste projeto, optei por não usar Scaffolding para exercitar a criação manual
 - Controllers e Endpoints.
 - Contexto de Banco de Dados (DbContext).
 - Migrations e Updates.
+
+![Preview da API no Swagger](assets/swagger-loja-de-veiculos.png)
